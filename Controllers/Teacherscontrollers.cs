@@ -25,7 +25,8 @@ namespace _2026_Teachers.Controllers
             {
                 "Madan",
                 "Manvika",
-                "Kavya"
+                "Kavya",
+                "vamsi"
             };
 
                 return Ok(data);
